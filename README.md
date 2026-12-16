@@ -33,3 +33,4 @@ Needs Android 10 or newer.
 Found a bug or have an idea? [Open an issue](https://github.com/Argusi/DoneYet-releases/issues).
 
 See [CHANGELOG.md](CHANGELOG.md) for what's new.
+
