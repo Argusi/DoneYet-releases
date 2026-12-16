@@ -1,0 +1,35 @@
+<p align="center"><img src="docs/icon.png" width="96" alt=""></p>
+
+# DoneYet
+
+A tasks and reminders app for Android. A reminder stays in your notifications until you tap **Done**.
+No accounts, no cloud, no history.
+
+- At the task's time a notification appears with **Done** and **Remind in N min**.
+- **Done** clears it and schedules the next repeat. A one-time task turns itself off.
+- **Remind**, or swiping it away, hides it and brings it back after the task's remind interval.
+- Repeats: daily, chosen days of the week, every N days or hours, monthly (the 29th–31st use the last day of
+  shorter months).
+- If the next repeat arrives while the last one is still not done, the same notification says **Overdue**
+  (never a second copy).
+- After a reboot, clock or time-zone change, alarms are set again and not-done reminders come back.
+- Times are local: 09:00 daily stays 09:00 after travel or a daylight-saving change.
+- Follows light/dark mode and your wallpaper colours.
+
+Needs Android 10 or newer.
+
+## Install
+
+1. On the phone, open [Releases](https://github.com/Argusi/DoneYet-releases/releases/latest), download
+   `DoneYet-x.y.z-android.apk` and open it. Android asks you to allow installing apps from your browser.
+2. Open DoneYet and allow notifications.
+3. If the red "settings need fixing" card shows, tap **Fix** and fix each red item in the Health Check
+   (Battery: tap Fix, then **Allow**).
+4. On Samsung phones, tap **Show me how** under "Samsung: Never sleeping apps" and follow the steps, so
+   reminders arrive on time.
+
+## Feedback
+
+Found a bug or have an idea? [Open an issue](https://github.com/Argusi/DoneYet-releases/issues).
+
+See [CHANGELOG.md](CHANGELOG.md) for what's new.
