@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-16
+
+### Added
+- New task by voice: tap the mic above **New task** and say it, like "remind me to call mum tomorrow at 5".
+  The form opens with the title, date and time filled in for you to check and save. It understands times
+  like "5 p.m.", "15:00", "1500", "half past 4", "noon", "in 20 minutes", "this afternoon" and "tonight",
+  and dates like "tomorrow", "Friday", "the 1st" and "3rd of January". "Remind me to" is left out of the
+  title. Repeats are set on the form: "every Monday" starts the task next Monday, and you pick the repeat.
+
 ## [1.1.0] - 2026-12-16
 
 ### Changed

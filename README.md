@@ -21,6 +21,9 @@ No accounts, no cloud, no history.
   (never a second copy).
 - After a reboot, clock or time-zone change, alarms are set again and not-done reminders come back.
 - Times are local: 09:00 daily stays 09:00 after travel or a daylight-saving change.
+- **New task by voice**: tap the mic and say "remind me to call mum tomorrow at 5". The form opens with
+  "Call mum", tomorrow, 17:00 filled in; check it and save. Hours without a.m./p.m. read 1–6 as afternoon and
+  7–11 as morning; "morning", "afternoon", "evening" and "tonight" decide. Set repeats on the form.
 - Follows light/dark mode. Pick a colour theme (green, teal, blue, slate, purple, rose, orange) or your wallpaper colours in Settings → Appearance.
 
 Needs Android 10 or newer.
