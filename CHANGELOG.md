@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-16
+
+### Added
+- **Never** under "If not done, remind again after": the reminder shows once with just **Done**, and
+  swiping it away doesn't bring it back. The task stays under Due now on Home until you tick it off, and
+  its next repeat still arrives as usual.
+
 ## [1.2.0] - 2026-12-16
 
 ### Added
