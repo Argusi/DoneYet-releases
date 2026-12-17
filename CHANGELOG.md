@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-16
+
+### Changed
+- New look: DoneYet green colours, each task shows its time on the left, a summary line under the title,
+  grouped settings and a **New task** button.
+- Colour themes: Green, Teal, Blue, Slate, Purple, Rose, Orange, or your wallpaper colours (**Settings →
+  Appearance → Colour**). Green is the default.
+
 ## [1.0.1] - 2026-12-16
 
 ### Added

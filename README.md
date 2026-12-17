@@ -5,6 +5,13 @@
 A tasks and reminders app for Android. A reminder stays in your notifications until you tap **Done**.
 No accounts, no cloud, no history.
 
+<p align="center">
+  <img src="docs/screenshots/home.png" width="200" alt="Task list with two tasks due now and four upcoming">
+  <img src="docs/screenshots/edit.png" width="200" alt="Editing a task: time, repeat and remind interval">
+  <img src="docs/screenshots/home-dark.png" width="200" alt="Task list in dark mode with the purple theme">
+  <img src="docs/screenshots/settings-dark.png" width="200" alt="Settings with the colour theme picker">
+</p>
+
 - At the task's time a notification appears with **Done** and **Remind in N min**.
 - **Done** clears it and schedules the next repeat. A one-time task turns itself off.
 - **Remind**, or swiping it away, hides it and brings it back after the task's remind interval.
@@ -14,7 +21,7 @@ No accounts, no cloud, no history.
   (never a second copy).
 - After a reboot, clock or time-zone change, alarms are set again and not-done reminders come back.
 - Times are local: 09:00 daily stays 09:00 after travel or a daylight-saving change.
-- Follows light/dark mode and your wallpaper colours.
+- Follows light/dark mode. Pick a colour theme (green, teal, blue, slate, purple, rose, orange) or your wallpaper colours in Settings → Appearance.
 
 Needs Android 10 or newer.
 
