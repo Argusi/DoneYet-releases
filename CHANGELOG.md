@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-16
+
+### Added
+- New task by voice now sets the repeat as well: "every day", "every other day", "every 3 days",
+  "every Monday and Thursday", "on Tuesdays", "weekdays", "Monday to Friday", "every weekend",
+  "every day except Sunday", "every week", "every other Monday", "fortnightly on Friday",
+  "on the 15th of every month", "monthly", "every 8 hours" and "hourly". A weekly task starts on the
+  nearest of its days still to come, today included. Repeats DoneYet can't hold ("every year",
+  "every 3 months", "twice a day", "every 30 minutes", "the first Monday of every month", "until Friday")
+  are left in the title as said, and the repeat stays Once for you to set.
+
 ## [1.2.1] - 2026-12-16
 
 ### Added

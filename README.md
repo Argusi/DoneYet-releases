@@ -24,7 +24,10 @@ No accounts, no cloud, no history.
 - Times are local: 09:00 daily stays 09:00 after travel or a daylight-saving change.
 - **New task by voice**: tap the mic and say "remind me to call mum tomorrow at 5". The form opens with
   "Call mum", tomorrow, 17:00 filled in; check it and save. Hours without a.m./p.m. read 1–6 as afternoon and
-  7–11 as morning; "morning", "afternoon", "evening" and "tonight" decide. Set repeats on the form.
+  7–11 as morning; "morning", "afternoon", "evening" and "tonight" decide. Repeats are filled in too:
+  "every day", "every other day", "every Monday and Thursday", "weekdays", "every day except Sunday",
+  "fortnightly on Friday", "on the 15th of every month", "every 8 hours". Repeats DoneYet can't hold
+  ("every year", "twice a day", "the first Monday of every month") stay in the title for you to set by hand.
 - Follows light/dark mode. Pick a colour theme (green, teal, blue, slate, purple, rose, orange) or your wallpaper colours in Settings → Appearance.
 
 Needs Android 10 or newer.
