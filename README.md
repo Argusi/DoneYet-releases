@@ -28,6 +28,13 @@ Needs Android 10 or newer.
 4. On Samsung phones, tap **Show me how** under "Samsung: Never sleeping apps" and follow the steps, so
    reminders arrive on time.
 
+## Updates
+
+DoneYet checks for a new version once a day and tells you with a notification. Tap it (or **Settings →
+Updates → Update**) and your browser downloads the new version; open the download to install it over the old
+one. Your tasks stay. Updates come from version 1.0.1 on; on 1.0.0, download new versions from
+[Releases](https://github.com/Argusi/DoneYet-releases/releases/latest).
+
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/Argusi/DoneYet-releases/issues).

@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-16
+
+### Added
+- Update check: DoneYet looks for a new version once a day and tells you with a notification. **Settings →
+  Updates** has **Check for updates**, and **Update** downloads the new version in your browser.
+
 ## [1.0.0] - 2026-12-16
 
 First public release.
