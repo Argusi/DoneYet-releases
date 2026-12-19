@@ -17,7 +17,8 @@ No accounts, no cloud, no history.
 - **Remind**, or swiping it away, hides it and brings it back after the task's remind interval. Set the
   interval to **Never** and it shows once with just **Done**; a swipe dismisses it for good.
 - **Alarm or Reminder** per task: an alarm rings at alarm volume (even on silent) until you tap **Done** or
-  **Remind**, and shows full screen over the lock screen. A reminder is a normal notification.
+  **Remind**, and shows full screen over the lock screen. A reminder is a normal notification. Pick each
+  type's sound in Settings.
 - Repeats: daily, chosen days of the week, every N days or hours, monthly (the 29th–31st use the last day of
   shorter months).
 - If the next repeat arrives while the last one is still not done, the same notification says **Overdue**

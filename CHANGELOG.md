@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-19
+
+### Added
+- **Reminder sound** and **Alarm sound** in Settings. Each opens the phone's sound picker, with a preview,
+  Default and Silent. The new sound applies from the next alert; vibration and Do Not Disturb settings carry over.
+
 ## [1.4.0] - 2026-12-19
 
 ### Added
