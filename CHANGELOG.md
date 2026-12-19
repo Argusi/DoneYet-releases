@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-19
+
+### Added
+- **Alarm** or **Reminder** for each task, under "Alert type". An alarm rings at alarm volume, even on
+  silent or vibrate, and keeps ringing until you tap **Done** or **Remind**. It wakes the screen and shows
+  a full-screen alarm over the lock screen. On Android 14 and later, tap **Allow full-screen alarms** once.
+  Reminder works as before and stays the default.
+- Voice picks the type: "set an alarm for 6 am", "alarm to take my pills at 9 pm", "wake me up at 7" and
+  "call the bank at 3 with an alarm" make an alarm; "remind me to…" makes a reminder.
+
 ## [1.3.0] - 2026-12-16
 
 ### Added

@@ -16,6 +16,8 @@ No accounts, no cloud, no history.
 - **Done** clears it and schedules the next repeat. A one-time task turns itself off.
 - **Remind**, or swiping it away, hides it and brings it back after the task's remind interval. Set the
   interval to **Never** and it shows once with just **Done**; a swipe dismisses it for good.
+- **Alarm or Reminder** per task: an alarm rings at alarm volume (even on silent) until you tap **Done** or
+  **Remind**, and shows full screen over the lock screen. A reminder is a normal notification.
 - Repeats: daily, chosen days of the week, every N days or hours, monthly (the 29th–31st use the last day of
   shorter months).
 - If the next repeat arrives while the last one is still not done, the same notification says **Overdue**
@@ -28,6 +30,7 @@ No accounts, no cloud, no history.
   "every day", "every other day", "every Monday and Thursday", "weekdays", "every day except Sunday",
   "fortnightly on Friday", "on the 15th of every month", "every 8 hours". Repeats DoneYet can't hold
   ("every year", "twice a day", "the first Monday of every month") stay in the title for you to set by hand.
+  "Set an alarm for 6 am" or "wake me up at 7" makes an alarm; "remind me to…" makes a reminder.
 - Follows light/dark mode. Pick a colour theme (green, teal, blue, slate, purple, rose, orange) or your wallpaper colours in Settings → Appearance.
 
 Needs Android 10 or newer.
